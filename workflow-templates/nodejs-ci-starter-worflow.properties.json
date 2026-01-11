@@ -1,0 +1,8 @@
+{
+    "name": "Looser Organization NodeJS CI",
+    "description": "Looser Organization CI starter worflow for NodeJS",
+    "iconName": "Looser-icon",
+    "categories": [
+        "NPM Config"
+    ]
+}
